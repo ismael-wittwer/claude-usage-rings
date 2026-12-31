@@ -1,0 +1,6 @@
+{
+  "name": "usage-rings",
+  "version": "0.1.0",
+  "description": "A panel beside the chat with today's usage ration ring, the day's progress and the week's limit.",
+  "types": "./types/index.d.ts"
+}
